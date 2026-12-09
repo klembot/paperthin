@@ -22,7 +22,7 @@
   },
   "type": "module",
   "dependencies": {
-    "rimraf": "^6.0.1"
+    "rimraf": "^6.1.4"
   },
   "engines": {
     "node": ">=20.0.0"
